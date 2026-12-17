@@ -1,6 +1,8 @@
-Production-ready Next.js (App Router) + TypeScript + Ant Design + Redux Toolkit (RTK + RTK Query) app implementing the currency exchange task.
+# Currency Exchange App
 
-## Requirements implemented
+Production-ready currency exchange app built with Next.js (App Router), TypeScript, Ant Design and Redux Toolkit (RTK + RTK Query).
+
+## Features
 
 - Default base: GBP; compare vs 7 currencies (USD, EUR, JPY, CHF, CAD, AUD, ZAR)
 - Change base currency
